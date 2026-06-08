@@ -1,0 +1,76 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Fortborn Development</title> 
+  
+  <style> 
+    * { margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+    } 
+    
+    :root {
+     --dark: #445264;
+      --gold: #a99a73; 
+    } 
+    
+    body { 
+      min-height: 100vh; 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      background: #ffffff; 
+      font-family: Arial, Helvetica, sans-serif; 
+    } 
+    
+    .container { 
+      text-align: center; 
+      padding: 2rem; 
+      width: 100%; 
+    }
+
+    .logo { 
+      width: min(700px, 80vw); 
+      height: auto; 
+      display: block; 
+      margin: 0 auto 2rem; 
+    } 
+    
+    .coming-soon {
+      color: var(--dark); 
+      font-size: clamp(1.2rem, 2vw, 1.8rem); 
+      letter-spacing: 0.35em; 
+      text-transform: uppercase; 
+      font-weight: 300; 
+    }
+
+    .subtitle { 
+      color: var(--gold); 
+      margin-top: 1rem; 
+      font-size: clamp(0.9rem, 1.2vw, 1.1rem); 
+      letter-spacing: 0.25em; 
+      text-transform: uppercase; 
+    } 
+  </style> 
+</head> 
+  <body> 
+    <div class="container"> 
+      <img 
+        src="fortborn-logo.png" 
+        alt="Fortborn Development" 
+        class="logo" 
+      /> 
+      
+    <div class="coming-soon"> 
+      Coming Soon 
+    </div>
+
+    <div class="subtitle"> 
+      Fortborn Development 
+    </div>
+
+  </div> 
+</body> 
+</html>
